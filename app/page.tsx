@@ -28,7 +28,7 @@ const cards: {
   {
     title: "Find your direction",
     description:
-      "Start with a clear path. Explore ideas, shape a plan, and take the next step with confidence.",
+      "Start with a clear path. Explore ideas, shape a plan, and take the next step with style.",
     label: "Explore the guide",
     href: "/components",
     icon: Compass,
